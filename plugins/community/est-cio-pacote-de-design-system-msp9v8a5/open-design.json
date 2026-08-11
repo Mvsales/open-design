@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "est-cio-pacote-de-design-system-msp9v8a5",
+  "title": "Estácio — pacote de Design System",
+  "version": "0.1.0",
+  "description": "Pacote reutilizável em português do Brasil para criar e revisar experiências digitais da Estácio. O nome do sistema é deliberadamente estável: campanhas, bolsas, datas e chamadas promocionais são conteúdo, não identidade",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

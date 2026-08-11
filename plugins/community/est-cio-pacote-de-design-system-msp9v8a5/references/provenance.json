@@ -1,0 +1,26 @@
+{
+  "candidateId": "df887569-e4b3-4f08-8f8e-7d9ee05cc283",
+  "projectId": "brand-estacio-78c81d",
+  "runId": "f5c4c396-3d3b-49a0-9e0b-5f6080a5c11e",
+  "conversationId": "21fdc06e-f7b1-4ba4-b05e-3f494e60dcb7",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md after a successful run.",
+    "detectedAt": 1786489635766
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 3652,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 3319,
+      "copied": true
+    }
+  ]
+}
